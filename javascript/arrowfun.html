@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device,initial-scale=1.0">
+        <title>document</title>
+        <script type="text/javascript">
+            function show()
+            {
+                document.write("clicked");
+            }
+            disap=()=>{
+                document.write("<br>arrow function clicked");
+            }
+            dis1=()=>{
+                document.write("<h2>double clicked</h1>");
+            }
+            myadd=(a,b)=>{
+               document.write("<h2>total:"+(a+b)+"</h2>"); 
+            }
+            myadd=(a,b,c)=>{
+               document.write("<h2>total:"+(a+b+c)+"</h2>");
+            }
+            test1=()=>{
+                console.log("cursor inside");
+                document.getElementById("t1").style.backgroundColor="lightblue";
+            }
+             test2=()=>{
+                console.log("cursor outside");
+                document.getElementById("t1").style.backgroundColor="lightgreen";
+            }
+
+        </script>
+    </head>
+    <body>
+        <button onclick="show()">click me</button>
+        <button onclick="disp()">click me</button>
+        <button ondblclick="dis1()">double click</button>
+        <button onclick="myadd(19,29)">find total</button>
+        <button onclick="myadd(19,29,20)">find total</button>
+        <input type="button" onclick="myadd(10,29,10)" value="find total"/>
+        <br>
+        <input type="text" id="t1" onfocus="test1()" onblur="test2()">
+    </body>
+</html>

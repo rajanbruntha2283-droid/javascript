@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script type="text/javascript">
+        findres=()=>
+    {
+        var m1=parseInt(document.getElementById("t1").value);
+        // var m2=parseInt(document.getElementById("t2").value);
+        // if(m1>m2)
+    // if(m1>34)
+    // if(m1>=18)
+    // if(m1>m2)
+    if(m1 % 4===0)
+    // if(m1 % 2==0)
+    {
+       document.getElementById("ans").innerHTML=`<h1>${m1} is leap year</h1>`;
+        // document.getElementById("ans").innerHTML=`<h1>${m1} is even number</h1>`;
+        //  document.getElementById("ans").innerHTML="greater";
+        //  document.getElementById("ans").innerHTML="eligible";
+        // document.getElementById("ans").innerHTML=`<font color='green'>pass</font>`;
+        // document.getElementById("ans").innerHTML="pass";
+        // document.getElementById("ans").style.color="green";
+    }
+    else
+    {
+         document.getElementById("ans").innerHTML=`<h1>${m1} is not leap year</h1>`;
+        //  document.getElementById("ans").innerHTML=`<h1>${m1} is odd number</h1>`;
+        //  document.getElementById("ans").innerHTML="non greater";
+        //  document.getElementById("ans").innerHTML="not-eligible";
+        // document.getElementById("ans").innerHTML=`<font color='red'>fail</font>`;
+        // document.getElementById("ans").innerHTML="fail";
+        // document.getElementById("ans").style.color="red";
+    }
+    }       
+    </script>
+</head>
+<body>
+    <input type="text" id="t1" placeholder="no.1">
+     <!-- <input type="text" id="t2" placeholder="no.2"> -->
+    <br>
+    <input type="button" onclick="findres()" value="result">
+    <div id="ans"></div>
+    
+</body>
+</html>

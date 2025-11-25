@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script type="text/javascript">
+        dis=()=>{
+            var n1=document.getElementById("t1").value;
+            var n2=document.getElementById("t2").value;
+            // var tot=parseInt(n1)*parseInt(n1)+parseInt(n2)*parseInt(n2);
+             var tot=parseInt(n1)**parseInt(n2);
+            // document.getElementById("res").innerHTML="("+n1+"<"+n2+")="+total;
+            // document.getElementById("res1").innerHTML=`(${n1}=${n2}2)=${tot}`;
+            // document.getElementById("res").innerHTML=`(${n1}<sup>2</sup>+${n2}<sup>2</sup>)=${tot}`;
+            document.getElementById("res").innerHTML=`(${n1}<sup>${n2}</sup>)=${tot}`;
+        }
+        show=()=>{
+            document.getElementById("res").innerHTML="typing....";
+        } 
+        show1=()=>{
+            document.getElementById("res").innerHTML="";
+        }
+    </script>
+</head>
+<body>
+    <input type="text" onkeydown="show()" onkeyup="show1()" id="t1" placeholder="enter no.1"><br>
+    <input type="text" id="t2" placeholder="enter no.2"><br>
+    <!-- <button onclick="dis()">find total</button> -->
+    <input type="button" onclick="dis()" value="find total">
+    <div id="res"></div>
+</body>
+</html>
